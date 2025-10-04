@@ -1,0 +1,17 @@
+# Ignore Windows executables and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Ignore common build folders
+/bin/
+/build/
+/Debug/
+/Release/
+
+# Ignore all JSON files
+*.json
+
+# Ignore all .cscode files
+*.cscode
